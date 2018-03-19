@@ -8,4 +8,4 @@
 6. on getProfile(id) response, groups object is sentence case, needs to be camel case
 7. Group creator should automatically join the group
 8. **is_read on getConversation's' should be updated on getConversation(with)**
-9. getConversations should have unread message count
+9. **getConversations should have unread message count** (see: countUnreadMessages)
