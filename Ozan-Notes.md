@@ -1,7 +1,7 @@
 # SERVER
 
 1. follow(id), getThreads queries makes the server down
-2. **Server ignores line breaks (on Messages) **
+2. **Server ignores line breaks (on Messages)**
 3. removeStar(url) needed (with star count in response)
 4. Comment functions needed (getComments, sendComment etc.)
 5. getGroups(id) needed (with member count in response)
