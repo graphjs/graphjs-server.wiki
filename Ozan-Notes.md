@@ -1,6 +1,6 @@
 # SERVER
 
-1. follow(id), getThreads queries makes the server down
+1. **follow(id)**, getThreads queries makes the server down (bi de getFollowers falan lazim sanirim?)
 2. **Server ignores line breaks (on Messages)**
 3. **removeStar(url) needed (with star count in response)** (unstar olarak implement ettim)
 4. **Comment functions needed (getComments, sendComment etc.)** (done, getComments ve addComment[url, content])
