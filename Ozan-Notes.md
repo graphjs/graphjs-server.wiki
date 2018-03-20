@@ -9,3 +9,9 @@
 7. **Group creator should automatically join the group** (oyle olmadigini nerden biliyosun, test ettin mi, ben bi grup yarattim direkt 1 uyesi vardi)
 8. **is_read on getConversation's' should be updated on getConversation(with)**
 9. **getConversations should have unread message count** (see: countUnreadMessages)
+
+
+~~
+Kendime notlar:
+
+removeStar buggy
